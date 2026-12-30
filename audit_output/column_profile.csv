@@ -1,0 +1,135 @@
+table,column,missing,missing_pct,unique,numeric_nonmissing,min,max,date_min,date_max,invalid_dates,top_values
+branches,branch_id,0,0.0,6,0,,,,,0,DEL001:1; PUN001:1; CHN001:1; HYD001:1; KOL001:1
+branches,branch_name,0,0.0,6,0,,,,,0,Delhi Central:1; Pune Distribution:1; Chennai South Hub:1; Hyderabad Logistics:1; Kolkata East Depot:1
+branches,city,0,0.0,6,0,,,,,0,Delhi:1; Pune:1; Chennai:1; Hyderabad:1; Kolkata:1
+branches,state,0,0.0,6,0,,,,,0,Delhi:1; Maharashtra:1; Tamil Nadu:1; Telangana:1; West Bengal:1
+branches,region,0,0.0,4,0,,,,,0,West:2; South:2; North:1; East:1
+branches,warehouse_type,0,0.0,4,0,,,,,0,Regional:2; Branch:2; Central:1; Service Hub:1
+branches,warehouse_capacity,0,0.0,6,0,,,,,0,45230 sqft:1; 38750 sqft:1; 41890 sqft:1; 36210 sqft:1; 29880 sqft:1
+branches,service_center_available,0,0.0,2,0,,,,,0,Yes:4; No:2
+branches,manager_id,0,0.0,6,6,4390,9593,,,0,9593:1; 6114:1; 7922:1; 4390:1; 5981:1
+branches,total_employees,0,0.0,6,6,49,92,,,0,92:1; 74:1; 81:1; 57:1; 49:1
+branches,avg_monthly_revenue,0,0.0,6,6,2894770,5234890,,,0,5234890:1; 4389120:1; 4567780:1; 3102455:1; 2894770:1
+branches,monthly_operational_cost,0,0.0,6,6,1743000,3189000,,,0,3189000:1; 2654000:1; 2739000:1; 1887000:1; 1743000:1
+branches,market_demand_index,0,0.0,4,6,6,9,,,0,8:2; 7:2; 9:1; 6:1
+customers,customer_id,0,0.0,500,0,,,,,0,C0001:1; C0330:1; C0343:1; C0342:1; C0341:1
+customers,customer_type,0,0.0,5,0,,,,,0,Government:114; Corporate:104; Dealer:99; Fleet Owner:95; Retail:88
+customers,industry_segment,0,0.0,6,0,,,,,0,Mining:98; Logistics:96; Construction:90; Infrastructure:79; Manufacturing:70
+customers,city,0,0.0,21,0,,,,,0,Chennai:73; Kolkata:63; Ahmedabad:60; Delhi:57; Pune:48
+customers,state,0,0.0,16,0,,,,,0,Gujarat:86; Tamil Nadu:83; Maharashtra:65; West Bengal:63; Delhi:57
+customers,pincode,0,0.0,500,500,100171,999725,,,0,991035:1; 894006:1; 675536:1; 631538:1; 555933:1
+customers,region,0,0.0,6,0,,,,,0,South:158; West:151; East:87; North:82; Central:11
+customers,branch_id,0,0.0,6,0,,,,,0,CHN001:102; KOL001:96; AHM001:88; PUN001:75; DEL001:71
+customers,credit_limit,0,0.0,500,500,10552,1493816,,,0,45896:1; 41835:1; 994769:1; 104911:1; 303484:1
+customers,current_balance,0,0.0,499,500,63,1435105,,,0,14738:2; 43284:1; 39842:1; 207197:1; 228953:1
+customers,payment_terms,0,0.0,5,0,,,,,0,Net 45:113; Net 60:107; Advance:103; Net 30:90; Net 15:87
+customers,customer_since,0,0.0,467,0,,,2015-01-07,2024-12-15,0,2021-05-09:3; 2019-07-20:3; 2020-02-21:2; 2023-06-13:2; 2015-01-07:2
+customers,last_purchase_date,0,0.0,449,0,,,2015-04-30,2024-12-27,0,2024-12-07:3; 2024-02-17:3; 2024-12-03:3; 2024-10-18:3; 2024-07-18:2
+customers,total_purchase_value,0,0.0,500,500,5173,4998438,,,0,3892818:1; 963946:1; 1163369:1; 4643507:1; 4561326:1
+customers,customer_rating,0,0.0,5,500,1,5,,,0,3:109; 1:106; 4:103; 5:94; 2:88
+inventory_master,product_id,0,0.0,30,0,,,,,0,P001:6; P002:6; P029:6; P028:6; P027:6
+inventory_master,branch_id,0,0.0,6,0,,,,,0,DEL001:30; PUN001:30; CHN001:30; HYD001:30; KOL001:30
+inventory_master,opening_stock,0,0.0,127,180,80,300,,,0,155:4; 171:3; 210:3; 300:3; 128:3
+inventory_master,reorder_level,0,0.0,75,180,24,119,,,0,33:7; 44:6; 62:6; 43:6; 59:5
+inventory_master,safety_stock,0,0.0,63,180,16,85,,,0,27:10; 40:9; 46:6; 43:6; 58:6
+inventory_master,max_stock,0,0.0,148,180,131,582,,,0,267:4; 181:3; 434:3; 133:3; 231:2
+inventory_master,current_stock,0,0.0,180,180,88853,121013,,,0,115928:1; 105387:1; 102734:1; 113260:1; 102636:1
+inventory_master,warehouse_bin,0,0.0,95,0,,,,,0,E17:5; F08:5; B09:4; A15:4; B15:3
+invoices,invoice_id,0,0.0,17836,0,,,,,0,INV-341709:3; INV-670479:2; INV-729386:2; INV-172424:2; INV-625811:2
+invoices,so_id,0,0.0,18033,0,,,,,0,SO-990591:1; SO-618417:1; SO-551108:1; SO-478636:1; SO-988955:1
+invoices,customer_id,0,0.0,500,0,,,,,0,C0153:56; C0475:55; C0288:55; C0178:54; C0119:51
+invoices,branch_id,0,0.0,6,0,,,,,0,CHN001:3677; KOL001:3413; AHM001:3115; DEL001:2682; PUN001:2668
+invoices,invoice_date,0,0.0,2203,0,,,2019-01-03,2025-01-13,0,2021-06-11:20; 2024-03-07:18; 2019-05-27:18; 2019-04-30:18; 2021-03-05:18
+invoices,due_date,0,0.0,2235,0,,,2019-01-20,2025-03-14,0,2023-10-30:20; 2022-03-23:19; 2019-05-30:19; 2023-10-07:19; 2020-01-27:18
+invoices,total_order_value,0,0.0,16248,18033,310,8169760,,,0,8700:14; 597000:12; 5800:12; 27550:11; 24650:11
+invoices,total_gst_amount,0,0.0,16951,18033,55.8,2282221.8000000003,,,0,1566.0:14; 1044.0:12; 4959.0:11; 167160.00000000003:11; 4437.0:10
+invoices,grand_total,0,0.0,16938,18033,365.8,10451981.8,,,0,10266.0:14; 6844.0:12; 32509.0:11; 764160.0:11; 29087.0:10
+invoices,payment_status,0,0.0,3,0,,,,,0,Paid:12536; Partially Paid:3660; Unpaid:1837
+payments,payment_id,0,0.0,19055,0,,,,,0,PAY-361416:3; PAY-711253:2; PAY-336216:2; PAY-396619:2; PAY-435746:2
+payments,invoice_id,0,0.0,16036,0,,,,,0,INV-351420:5; INV-887834:5; INV-365434:4; INV-682749:4; INV-341709:4
+payments,payment_date,0,0.0,2243,0,,,2019-01-09,2025-03-20,0,2023-08-11:22; 2022-01-11:21; 2019-10-19:19; 2020-09-23:19; 2019-05-03:19
+payments,payment_amount,0,0.0,18778,19257,19.13,9970301.0,,,0,32509.0:8; 10266.0:8; 194688.0:7; 6844.0:7; 203776.0:6
+payments,payment_method,0,0.0,5,0,,,,,0,UPI:3905; Credit Card:3887; Bank Transfer:3871; Cheque:3819; Cash:3775
+products,product_id,0,0.0,30,0,,,,,0,P001:1; P002:1; P029:1; P028:1; P027:1
+products,product_name,0,0.0,30,0,,,,,0,Hydraulic Pump HP-300:1; Engine Oil Filter OF-90:1; Pressure Sensor PS-90:1; Light Assembly LA-18:1; O-Ring Set OR-50:1
+products,category,0,0.0,15,0,,,,,0,Hydraulic:6; Undercarriage:4; Engine:4; Electrical:3; Filters:2
+products,machine_type,0,0.0,6,0,,,,,0,Excavator:16; Loader:5; Bulldozer:5; All:2; Crane:1
+products,brand,0,0.0,6,0,,,,,0,CAT:7; JCB:6; Volvo:6; Komatsu:4; Tata Hitachi:4
+products,model_compatibility,0,0.0,18,0,,,,,0,JCB 3DX:5; CAT 320D:4; Tata Hitachi EX 200:2; Volvo EC210:2; All Models:2
+products,unit_cost,0,0.0,30,30,180,95500,,,0,18950:1; 450:1; 2750:1; 1450:1; 260:1
+products,unit_price,0,0.0,28,30,310,119000,,,0,39800:2; 1450:2; 24500:1; 520:1; 3950:1
+products,margin_percentage,0,0.0,30,30,20.8,84.6,,,0,29.2:1; 37.3:1; 43.6:1; 55.2:1; 84.6:1
+products,gst_rate,0,0.0,2,30,18,28,,,0,28:17; 18:13
+products,weight_kg,0,0.0,29,30,0.2,320.0,,,0,0.6:2; 38.5:1; 18.0:1; 1.4:1; 0.2:1
+products,dimensions_cm,0,0.0,29,0,,,,,0,40x25x25:2; 80x3x3:1; 10x8x6:1; 22x16x14:1; 8x8x4:1
+products,material_type,0,0.0,10,0,,,,,0,steel:13; alloy:5; rubber:4; synthetic:2; paper:1
+products,warranty_months,0,0.0,5,30,3,24,,,0,12:13; 6:11; 18:2; 24:2; 3:2
+products,reorder_level,0,0.0,20,30,3,200,,,0,10:4; 12:3; 6:3; 40:2; 8:2
+products,safety_stock,0,0.0,17,30,2,100,,,0,5:4; 3:4; 6:3; 40:2; 2:2
+products,max_stock_level,0,0.0,19,30,8,500,,,0,30:3; 25:3; 200:3; 40:2; 150:2
+products,lead_time_days,0,0.0,19,30,4,40,,,0,18:3; 20:3; 24:2; 10:2; 22:2
+products,criticality_level,0,0.0,3,0,,,,,0,High:16; Medium:11; Low:3
+products,usage_frequency,0,0.0,3,0,,,,,0,Medium:17; High:9; Low:4
+products,uom,0,0.0,3,0,,,,,0,piece:24; set:5; cartridge:1
+products,last_purchase_price,0,0.0,30,30,170,94000,,,0,18500:1; 430:1; 2650:1; 1380:1; 250:1
+products,last_purchase_date,0,0.0,30,0,,,2019-03-15,2025-04-27,0,2019-03-15:1; 2019-07-22:1; 2023-01-09:1; 2022-02-18:1; 2021-09-14:1
+purchase_orders_header,po_id,0,0.0,24000,0,,,,,0,PO-141186:1; PO-568718:1; PO-992812:1; PO-979519:1; PO-541725:1
+purchase_orders_header,supplier_id,0,0.0,8,0,,,,,0,SUP0005:3044; SUP0006:3038; SUP0003:3033; SUP0007:3028; SUP0008:3010
+purchase_orders_header,branch_id,0,0.0,6,0,,,,,0,PUN001:4039; CHN001:4018; HYD001:4011; AHM001:4007; DEL001:4006
+purchase_orders_header,order_date,0,0.0,2192,0,,,2019-01-01,2024-12-31,0,2024-08-06:23; 2022-12-16:23; 2021-10-25:22; 2019-05-09:22; 2021-08-29:22
+purchase_orders_header,expected_delivery_date,0,0.0,2207,0,,,2019-01-11,2025-01-28,0,2023-10-13:24; 2020-09-18:23; 2021-06-17:23; 2023-04-25:22; 2024-12-17:22
+purchase_orders_header,received_date,2370,9.88,2207,0,,,2019-01-11,2025-01-28,0,2021-09-14:22; 2019-06-20:22; 2024-12-17:21; 2019-03-02:21; 2021-04-07:20
+purchase_orders_header,po_status,0,0.0,2,0,,,,,0,Received:21630; Cancelled:2370
+purchase_orders_header,total_cost,0,0.0,24000,24000,5675.01,87121612.67,,,0,22955232.11:1; 25820173.91:1; 2256213.0599999996:1; 984130.86:1; 8939863.58:1
+purchase_orders_header,total_gst_amount,0,0.0,24000,24000,1021.5018,24394051.5476,,,0,6427464.990800001:1; 7225799.6228:1; 406118.35079999996:1; 254991.7298:1; 2408869.8084000004:1
+purchase_orders_header,grand_total,0,0.0,24000,24000,6696.5118,111515664.2176,,,0,29382697.1008:1; 33045973.532799996:1; 2662331.4107999997:1; 1239122.5898:1; 11348733.3884:1
+purchase_orders_lines,po_id,0,0.0,24000,0,,,,,0,PO-551156:12; PO-878667:12; PO-440074:12; PO-503072:12; PO-329927:12
+purchase_orders_lines,line_number,0,0.0,12,155495,1,12,,,0,1:24000; 2:21945; 3:19896; 4:17894; 5:15879
+purchase_orders_lines,product_id,0,0.0,30,0,,,,,0,P024:5313; P014:5312; P012:5294; P018:5288; P010:5285
+purchase_orders_lines,quantity,0,0.0,281,155495,20,300,,,0,179:601; 165:599; 152:597; 133:595; 74:594
+purchase_orders_lines,unit_cost,0,0.0,142292,155495,186.05,107090.25,,,0,321.28:7; 400.24:6; 1101.65:6; 357.99:6; 374.81:6
+purchase_orders_lines,gst_rate,0,0.0,2,155495,18,28,,,0,28:88335; 18:67160
+purchase_orders_lines,line_total,0,0.0,155278,155495,3763.6,32102145.0,,,0,42229.0:2; 221787.44:2; 25324.52:2; 76588.6:2; 96128.0:2
+purchase_orders_lines,gst_amount,0,0.0,155288,155495,677.4480000000001,8988600.600000001,,,0,20657.592:2; 48498.534:2; 24578.073:2; 282915.7464:2; 10097.856:2
+purchase_orders_lines,line_grand_total,0,0.0,155287,155495,4441.048000000001,41090745.6,,,0,181763.89599999998:2; 76290.068:2; 44495.44:2; 90374.54800000001:2; 113431.04000000001:2
+sales_orders_header,so_id,0,0.0,20000,0,,,,,0,SO-990591:1; SO-600707:1; SO-426702:1; SO-793799:1; SO-369154:1
+sales_orders_header,customer_id,0,0.0,500,0,,,,,0,C0288:63; C0153:59; C0119:58; C0475:58; C0380:58
+sales_orders_header,branch_id,0,0.0,6,0,,,,,0,CHN001:4067; KOL001:3794; AHM001:3446; PUN001:2972; DEL001:2953
+sales_orders_header,order_date,0,0.0,2192,0,,,2019-01-01,2024-12-31,0,2024-09-26:25; 2022-08-16:22; 2023-03-03:22; 2021-05-17:21; 2019-11-13:19
+sales_orders_header,delivery_date,0,0.0,2204,0,,,2019-01-02,2025-01-13,0,2021-06-11:23; 2024-03-07:20; 2021-03-05:19; 2019-05-27:19; 2024-09-07:19
+sales_orders_header,order_status,0,0.0,2,0,,,,,0,Delivered:18033; Cancelled:1967
+sales_orders_header,payment_terms,0,0.0,5,0,,,,,0,Net 45:4485; Net 60:4235; Advance:4183; Net 30:3604; Net 15:3493
+sales_orders_header,total_order_value,0,0.0,17905,20000,310,8169760,,,0,8700:14; 5800:12; 27550:12; 597000:12; 24650:11
+sales_orders_header,total_gst_amount,0,0.0,18758,20000,55.8,2282221.8000000003,,,0,1566.0:14; 4959.0:12; 1044.0:12; 167160.00000000003:11; 42588.00000000001:10
+sales_orders_header,grand_total,0,0.0,18735,20000,365.8,10451981.8,,,0,10266.0:14; 6844.0:12; 32509.0:12; 764160.0:11; 29087.0:10
+sales_orders_header,sales_channel,0,0.0,4,0,,,,,0,Field Sales:5036; Dealer Network:5028; Counter Sale:5014; Online:4922
+sales_orders_lines,so_id,0,0.0,20000,0,,,,,0,SO-213377:12; SO-998592:12; SO-287312:12; SO-479336:12; SO-909219:12
+sales_orders_lines,line_number,0,0.0,12,130402,1,12,,,0,1:20000; 2:18353; 3:16711; 4:15086; 5:13406
+sales_orders_lines,product_id,0,0.0,30,0,,,,,0,P011:4462; P006:4440; P016:4437; P010:4434; P017:4434
+sales_orders_lines,quantity,0,0.0,20,130402,1,20,,,0,12:6714; 7:6648; 1:6637; 18:6587; 11:6551
+sales_orders_lines,unit_price,0,0.0,28,130402,310,119000,,,0,39800:8657; 1450:8642; 27600:4462; 11200:4440; 10200:4437
+sales_orders_lines,gst_rate,0,0.0,2,130402,18,28,,,0,28:73726; 18:56676
+sales_orders_lines,line_total,0,0.0,534,130402,310,2380000,,,0,8700:660; 5800:652; 11600:648; 2900:624; 22500:486
+sales_orders_lines,gst_amount,0,0.0,534,130402,55.8,666400.0000000001,,,0,1566.0:660; 1044.0:652; 2088.0:648; 522.0:624; 4050.0:486
+sales_orders_lines,line_grand_total,0,0.0,534,130402,365.8,3046400.0,,,0,10266.0:660; 6844.0:652; 13688.0:648; 3422.0:624; 26550.0:486
+stock_ledger,movement_id,0,0.0,237230,0,,,,,0,MOV-OUT-184742:1; MOV-OUT-186530:1; MOV-OUT-257956:1; MOV-IN-44915:1; MOV-IN-44912:1
+stock_ledger,product_id,0,0.0,30,0,,,,,0,P012:8082; P011:8081; P010:8072; P017:8023; P007:8001
+stock_ledger,branch_id,0,0.0,6,0,,,,,0,CHN001:44029; KOL001:41272; AHM001:39911; DEL001:37967; PUN001:37751
+stock_ledger,movement_type,0,0.0,3,0,,,,,0,IN:127611; OUT:107165; ADJUSTMENT:2454
+stock_ledger,movement_date,0,0.0,2218,0,,,2019-01-01,2025-01-28,0,2019-11-27:214; 2023-04-30:212; 2024-12-17:210; 2024-04-02:202; 2021-10-18:197
+stock_ledger,quantity,0,0.0,300,237230,1,300,,,0,20:5828; 12:5569; 17:5509; 18:5493; 1:5491
+stock_ledger,reference_type,0,0.0,3,0,,,,,0,PO:127611; SO:107165; ADJ:2454
+stock_ledger,reference_id,0,0.0,43709,0,,,,,0,PO-143567:12; SO-382786:12; PO-185159:12; SO-336029:12; SO-282982:12
+stock_ledger,running_balance,0,0.0,98171,237230,14,121013,,,0,22609:11; 84379:11; 90375:11; 76490:10; 81612:10
+suppliers,supplier_id,0,0.0,8,0,,,,,0,SUP0001:1; SUP0002:1; SUP0003:1; SUP0004:1; SUP0005:1
+suppliers,supplier_name,0,0.0,8,0,,,,,0,Shenzhen OEM Supplies:1; Guangzhou Local Vendor Supplies:1; Shanghai Distributor Supplies:1; Ningbo Distributor Supplies:1; Tianjin OEM Supplies:1
+suppliers,supplier_type,0,0.0,3,0,,,,,0,OEM:3; Distributor:3; Local Vendor:2
+suppliers,product_category,0,0.0,3,0,,,,,0,Small Parts:3; Large Parts:3; Medium Parts:2
+suppliers,city,0,0.0,8,0,,,,,0,Shenzhen:1; Guangzhou:1; Shanghai:1; Ningbo:1; Tianjin:1
+suppliers,province,0,0.0,6,0,,,,,0,Guangdong:2; Zhejiang:2; Shanghai:1; Tianjin:1; Shandong:1
+suppliers,region,0,0.0,3,0,,,,,0,East China:5; South China:2; North China:1
+suppliers,pincode,0,0.0,8,8,202099,966203,,,0,586808:1; 966203:1; 655757:1; 536477:1; 334261:1
+suppliers,lead_time_days,0,0.0,7,8,10,28,,,0,10:2; 19:1; 16:1; 18:1; 28:1
+suppliers,reliability_score,0,0.0,3,8,3,5,,,0,5:3; 3:3; 4:2
+suppliers,import_duty_rate,0,0.0,4,8,5,15,,,0,8:3; 5:2; 15:2; 12:1
+suppliers,china_tax_id,0,0.0,8,0,,,,,0,90SUZHOU398241:1; 89TIANJI357980:1; 96SHENZH983302:1; 39GUANGZ946640:1; 59GUANGZ986793:1

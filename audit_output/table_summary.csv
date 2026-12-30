@@ -1,0 +1,13 @@
+table,rows,columns,exact_duplicate_rows,duplicate_primary_key_rows,primary_key,missing_cells,missing_cell_pct
+branches,6,13,0,0,branch_id,0,0.0
+customers,500,15,0,0,customer_id,0,0.0
+inventory_master,180,8,0,0,product_id+branch_id,0,0.0
+invoices,18033,10,0,197,invoice_id,0,0.0
+payments,19257,5,0,202,payment_id,0,0.0
+products,30,23,0,0,product_id,0,0.0
+purchase_orders_header,24000,10,0,0,po_id,2370,0.99
+purchase_orders_lines,155495,9,0,0,po_id+line_number,0,0.0
+sales_orders_header,20000,11,0,0,so_id,0,0.0
+sales_orders_lines,130402,9,0,0,so_id+line_number,0,0.0
+stock_ledger,237230,9,0,0,movement_id,0,0.0
+suppliers,8,12,0,0,supplier_id,0,0.0

@@ -1,0 +1,22 @@
+check,value,detail
+invoices duplicated invoice_id values,196,max rows per id=3
+payments duplicated payment_id values,201,max rows per id=3
+Invoice IDs overpaid when grouped by invoice_id,0,Row-level apparent overpayments are an artefact of duplicate invoice IDs
+Invoices with no payments,1802,Unpaid:1802
+Cancelled sales orders,1967,Explains sales orders without invoices
+Cancelled purchase orders,2370,Explains missing received_date
+Inventory rows where current_stock != latest ledger running_balance,14,of 180; max diff=515
+Inventory rows where opening+net movements != current_stock,180,of 180; ADJUSTMENT sign convention may explain part
+ADJUSTMENT movements,2454,quantity always positive in file
+Sales lines belonging to cancelled orders,12746,
+Stock OUT movements referencing cancelled sales orders,1275,
+Purchase lines belonging to cancelled POs,15418,
+Stock IN movements referencing cancelled POs,1542,
+Customers whose region differs from assigned branch region,106,of 500
+Invoices where due_days != sales order payment terms,3755,of 18033
+sales_orders_header.order_date range,2019-01-01 to 2024-12-31,
+invoices.invoice_date range,2019-01-03 to 2025-01-13,
+payments.payment_date range,2019-01-09 to 2025-03-20,
+purchase_orders_header.order_date range,2019-01-01 to 2024-12-31,
+stock_ledger.movement_date range,2019-01-01 to 2025-01-28,
+customers.customer_since range,2015-01-07 to 2024-12-15,

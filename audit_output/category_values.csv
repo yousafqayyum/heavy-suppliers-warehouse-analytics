@@ -1,0 +1,18 @@
+table,column,distinct,values
+sales_orders_header,order_status,2,Delivered:18033; Cancelled:1967
+sales_orders_header,payment_terms,5,Net 45:4485; Net 60:4235; Advance:4183; Net 30:3604; Net 15:3493
+sales_orders_header,sales_channel,4,Field Sales:5036; Dealer Network:5028; Counter Sale:5014; Online:4922
+invoices,payment_status,3,Paid:12536; Partially Paid:3660; Unpaid:1837
+purchase_orders_header,po_status,2,Received:21630; Cancelled:2370
+payments,payment_method,5,UPI:3905; Credit Card:3887; Bank Transfer:3871; Cheque:3819; Cash:3775
+stock_ledger,movement_type,3,IN:127611; OUT:107165; ADJUSTMENT:2454
+stock_ledger,reference_type,3,PO:127611; SO:107165; ADJ:2454
+products,category,15,Hydraulic:6; Undercarriage:4; Engine:4; Electrical:3; Filters:2; Seals:2; Attachments:1; Brakes:1; Transmission:1; Cooling:1; Belts:1; Pins & Bushes:1; Cabin:1; Lubricants:1; Sensors:1
+products,criticality_level,3,High:16; Medium:11; Low:3
+products,usage_frequency,3,Medium:17; High:9; Low:4
+products,uom,3,piece:24; set:5; cartridge:1
+customers,customer_type,5,Government:114; Corporate:104; Dealer:99; Fleet Owner:95; Retail:88
+customers,payment_terms,5,Net 45:113; Net 60:107; Advance:103; Net 30:90; Net 15:87
+customers,region,6,South:158; West:151; East:87; North:82; Central:11; North East:11
+branches,region,4,West:2; South:2; North:1; East:1
+branches,warehouse_type,4,Regional:2; Branch:2; Central:1; Service Hub:1

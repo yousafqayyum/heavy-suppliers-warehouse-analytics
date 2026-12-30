@@ -1,0 +1,11 @@
+area,check,count,denominator,pct,severity,likely_cause,reporting_impact
+inventory_master,current_stock above max_stock,180,180,100.0,High,Stock balance includes wrong unit/branch or max level stale,Overstock and warehouse-space reports unreliable
+payments,Apparent row-level overpayment caused by duplicate invoice_id (grouped by invoice_id: none),312,18033,1.73,High,"Duplicate payment, wrong invoice allocation, advance not separated",Cash/receivables overstated or understated
+invoices,Duplicate primary key (invoice_id),197,18033,1.09,High,Repeated load or key not enforced,Double counting in joins and totals
+payments,Duplicate primary key (payment_id),202,19257,1.05,High,Repeated load or key not enforced,Double counting in joins and totals
+invoices,No matching row in payments,1802,18033,9.99,Medium,Incomplete transaction flow or cancelled/unpaid document,Header totals cannot be explained by detail; ageing/receivables may be wrong
+purchase_orders_header,Missing received_date,2370,24000,9.88,Medium,"Optional field, incomplete capture, or source-system gap","Incomplete filtering, joins, ageing and KPI calculation"
+products,margin_percentage does not match price/cost,1,30,3.33,Medium,Margin stored manually and stale,Pricing decisions use wrong margin
+payments,payment_date before invoice_date,208,19678,1.06,Medium,Advance payment or wrong invoice allocation,Collection-days KPI wrong
+invoices,Fully paid by amount but status not Paid,65,18033,0.36,Medium,Status not refreshed after payment,Collection follow-up on settled invoices
+stock_ledger,Possible duplicate movements (same product/branch/date/type/qty/reference),608,237230,0.26,Medium,Interface retry or duplicate posting,Stock balance double-counted

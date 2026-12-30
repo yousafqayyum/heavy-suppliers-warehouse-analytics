@@ -1,0 +1,19 @@
+{
+  "tables": {
+    "branches": 6,
+    "customers": 500,
+    "inventory_master": 180,
+    "invoices": 18033,
+    "payments": 19257,
+    "products": 30,
+    "purchase_orders_header": 24000,
+    "purchase_orders_lines": 155495,
+    "sales_orders_header": 20000,
+    "sales_orders_lines": 130402,
+    "stock_ledger": 237230,
+    "suppliers": 8
+  },
+  "total_rows": 605141,
+  "findings": 10,
+  "high_findings": 4
+}
